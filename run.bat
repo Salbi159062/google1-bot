@@ -1,0 +1,6 @@
+@echo off
+echo Installing dependencies...
+pip install -r requirements.txt
+echo Starting the Discord bot...
+python GeminiDiscordBot.py
+pause
